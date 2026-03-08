@@ -1,0 +1,26 @@
+[package]
+name = "trezoa-loader-v3-program-client"
+version = "0.0.0"
+edition = "2021"
+readme = "README.md"
+license-file = "../../LICENSE"
+
+[features]
+test-sbf = []
+serde = ["dep:serde", "dep:serde_with"]
+
+[dependencies]
+kaigan = { version = "^0.4", features = ["serde"] }
+borsh = "^0.10"
+num-derive = "^0.4"
+num-traits = "^0.2"
+serde = { version = "^1.0", features = ["derive"], optional = true }
+serde_with = { version = "^3.0", optional = true }
+trezoa-account = "^2.2.1"
+trezoa-account-info = "^2.2.1"
+trezoa-cpi = "^2.2.1"
+trezoa-decode-error = "^2.2.1"
+trezoa-instruction = "^2.2.1"
+trezoa-program-error = "^2.2.1"
+trezoa-pubkey = { version = "^2.2.1", features = ["curve25519", "borsh"] }
+thiserror = "^1.0"

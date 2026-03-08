@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = ["clients/rust"]
+
+[workspace.metadata.cli]
+trezoa = "2.2.1"
+
+[workspace.metadata.toolchains]
+format = "nightly-2024-05-02"
+lint = "nightly-2024-05-02"
